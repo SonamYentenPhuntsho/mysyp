@@ -1,0 +1,92 @@
+body {
+    font-size: 21px;
+}
+
+nav a {
+    font-size: 16px !important;
+}
+
+.owner-side-button {
+    background: #163a5f;
+}
+
+.owner-side-button:hover {
+    background: #0b2239;
+    color: #8ec5ff;
+}
+
+h1 {
+    font-size: 40px !important;
+}
+
+h2 {
+    font-size: 24px !important;
+}
+
+h3 {
+    font-size: 20px !important;
+}
+
+p,
+.subtitle,
+.welcome p,
+.about p,
+.contact-item a {
+    font-size: 18px !important;
+}
+
+.footer,
+footer {
+    font-size: 16px !important;
+}
+
+input,
+select,
+textarea,
+button,
+.btn,
+.back-btn {
+    font-size: 16px !important;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        font-size: 12px !important;
+    }
+
+    h1 {
+        font-size: 28px !important;
+    }
+
+    h2 {
+        font-size: 24px !important;
+    }
+
+    p,
+    .subtitle,
+    .welcome p,
+    .about p,
+    .contact-item a {
+        font-size: 18px !important;
+    }
+}
+
+.owner-side-button {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    z-index: 1000;
+    display: inline-block;
+    padding: 12px 18px;
+    background: #1f4e79;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+}
+
+.owner-side-button:hover {
+    background: #163a5f;
+    color: #8ee3cf;
+}
